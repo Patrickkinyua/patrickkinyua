@@ -1,3 +1,5 @@
+👋 Hi, I'm Patrick Kinyua
+
 Software Developer | Science Educator | EdTech Builder
 
 I build technology with one purpose: to solve real-world problems and improve education through software.
