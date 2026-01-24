@@ -1,91 +1,137 @@
-# 👋 Hi, I'm Patrick Kinyua
+Software Developer | Science Educator | EdTech Builder
 
-🎯 A passionate **Front-End Developer** crafting modern, user-focused web interfaces  
-🎓 Student at **ALX Africa** | 💻 Open to freelance & remote opportunities  
-🌐 Turning creative ideas into responsive, dynamic, and visually stunning websites  
-📍 Based in Kenya  
+I build technology with one purpose: to solve real-world problems and improve education through software.
 
----
+With a background in science and training in both Front-End and Back-End Web Development, I focus on creating systems that are not only functional, but meaningful — especially in learning, youth empowerment, and community development.
 
-## 💼 About Me
+🚀 What I Do
 
-- 💡 Self-driven and detail-oriented front-end web developer
-- 🎨 Lover of pixel-perfect UI, bold animations, and clean, maintainable code
-- 🧠 Currently focused on building real-world projects with **React**, **Tailwind CSS**, and **JavaScript**
-- 🧪 Always exploring modern frameworks and tools to improve my development workflow
-- 🧑‍🎓 Student at **ALX Africa**, gaining hands-on experience in full-stack software engineering
-- 🧩 Passionate about the intersection of design, education, and technology
+I design and build full web applications — from the user interface to the server logic behind the scenes.
 
----
+I combine:
 
-## 🛠️ Tech Stack
+🧠 Analytical thinking from science
 
-| Tech         | Description                            |
-|--------------|----------------------------------------|
-| 💻 Languages | HTML, CSS, JavaScript, TypeScript      |
-| ⚛️ Frameworks | React, Next.js, Tailwind CSS, Bootstrap |
-| 🧰 Tools      | Git, GitHub, Figma, VS Code, NPM       |
-| 📦 Other      | Firebase, Vite, Netlify, Vercel        |
+🖥 Engineering discipline from software development
 
----
+🎓 Educational insight for real learning impact
 
-## 📌 Featured Projects
+This allows me to build systems that are:
+usable, scalable, and purpose-driven.
 
-Here are some projects that reflect my capabilities and creativity:
+🎓 Training & Certifications
 
-### 🔹 [💼 My Portfolio Website](https://patrickk.netlify.app)
-> A vibrant, animated, dark-themed portfolio showcasing my skills and projects  
-> `HTML` `CSS` `JavaScript` `Responsive Design`  
-> 🌀 Custom hover effects, CV download, social links, and smooth transitions
+ALX Software Engineering Program
 
-### 🔹 [🏫 University Website Project](https://github.com/patrickkinyua/university-site)
-> A dynamic, client-based site showcasing programs, facilities, and modern UI cards  
-> `HTML` `CSS` `JavaScript` `Client Branding`
+🔹 Front-End Web Development
 
-### 🔹 [🔍 Lost & Found App UI](https://github.com/patrickkinyua/lost-found-app)
-> UI prototype for a community-based platform to report and recover lost items  
-> `React` `Modern UX` `Wireframes + Front-end Logic`
+Responsive web interfaces
 
----
+User experience and accessibility
 
-## 📈 GitHub Stats
+Structuring maintainable UI code
 
-![Patrick's GitHub Stats](https://github-readme-stats.vercel.app/api?username=patrickkinyua&show_icons=true&theme=tokyonight&hide=contribs&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=patrickkinyua&layout=compact&theme=tokyonight)
+Connecting front-end systems with APIs
 
----
+Performance-focused design
 
-## 🚀 Currently Learning
+🔹 Back-End Web Development
 
-- 🌀 Advanced animations with Framer Motion
-- 🌍 Building accessible and mobile-first web apps
-- 💼 Real-world product design and deployment
-- 🧪 JavaScript deep dive + React state management
+Server-side application architecture
 
----
+RESTful API design and integration
 
-## 📫 Let’s Connect
+Database design and data modeling
 
-- 🌐 **Portfolio**: [patrickk.netlify.app](https://patrickk.netlify.app)
-- 💼 **LinkedIn**: [Patrick Kinyua](https://www.linkedin.com/in/patrick-kinyua-119216267/)
-- ✉️ **Email**: patrickkinyua2004@gmail.com
+Authentication and security principles
 
----
+Writing clean, modular, production-ready code
 
-> "I don't just write code — I craft **experiences**. Let's build something meaningful together."
+💻 Technical Skills
+🌐 Front-End
 
+HTML5, CSS3
 
-<!--
-**Patrickkinyua/patrickkinyua** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+JavaScript (ES6+)
 
-Here are some ideas to get you started:
+React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Responsive Design
+
+UI/UX Principles
+
+⚙️ Back-End
+
+Node.js
+
+Express.js
+
+REST APIs
+
+Authentication & Security
+
+Server Architecture
+
+🗄 Databases
+
+MongoDB
+
+SQL fundamentals
+
+🛠 Tools & Workflow
+
+Git & GitHub
+
+VS Code
+
+Postman
+
+npm
+
+Environment configuration (.env)
+
+🎯 Current Focus
+
+I’m especially interested in building:
+
+📚 Educational platforms
+
+🌍 EdTech solutions
+
+📱 Youth empowerment applications
+
+🧾 Real-world business tools (tracking, management systems)
+
+🌐 Scalable full-stack web systems
+
+🧩 How I Think About Software
+
+I approach development with an engineering mindset:
+
+Break complex problems into systems
+
+Design before coding
+
+Prioritize maintainability
+
+Focus on performance and reliability
+
+Build for real users, not just demos
+
+For me, good software is not just code that runs — it’s code that lasts, scales, and solves a real problem.
+
+📌 Goals
+
+Become a strong Full-Stack Engineer
+
+Contribute to education-focused technology
+
+Build digital tools that empower communities
+
+Work on systems that impact thousands of users
+
+📫 Let’s Connect
+
+I’m always open to collaboration, learning, and meaningful tech projects.
+
+“Technology is most powerful when it improves people’s lives.”
