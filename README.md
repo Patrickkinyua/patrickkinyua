@@ -1,139 +1,69 @@
-👋 Hi, I'm Patrick Kinyua
+# Hi, I'm Patrick Kinyua 👋
 
-Software Developer | Science Educator | EdTech Builder
+**Software Developer at DigiTech Africa · Backend Engineer · EdTech Builder**
 
-I build technology with one purpose: to solve real-world problems and improve education through software.
+I build backend-heavy web systems designed for real African contexts — from M-Pesa-integrated fintech tools to school management platforms. Based in Nairobi, Kenya 🇰🇪
 
-With a background in science and training in both Front-End and Back-End Web Development, I focus on creating systems that are not only functional, but meaningful — especially in learning, youth empowerment, and community development.
+---
 
-🚀 What I Do
+## 🏗️ What I'm Building
 
-I design and build full web applications — from the user interface to the server logic behind the scenes.
+### [DeniPay](https://github.com/your-link-here)
+> Debt management PWA for Kenyan SMEs
 
-I combine:
+A React + Supabase progressive web app that helps small businesses track customer debt, send payment reminders, and collect via **M-Pesa STK push**. Built for the informal market — dukas, shops, and agencies.
 
-🧠 Analytical thinking from science
+`React` `Supabase` `M-Pesa API` `PWA` `PostgreSQL`
 
-🖥 Engineering discipline from software development
+---
 
-🎓 Educational insight for real learning impact
+### [school_connect](https://github.com/Tion-lang/school_connect)
+> Django REST API for school communication
 
-This allows me to build systems that are:
-usable, scalable, and purpose-driven.
+A multi-role platform connecting schools, teachers, students, and parents. Handles attendance, academics, and internal communication through a clean REST API.
 
-🎓 Training & Certifications
+`Django` `Django REST Framework` `drf-yasg` `PostgreSQL`
 
-ALX Software Engineering Program
+---
 
-🔹 Front-End Web Development
+## 🛠️ Tech Stack
 
-Responsive web interfaces
+**Backend** — where I spend most of my time
+```
+Python · Django · Django REST Framework
+Node.js · Express.js · REST APIs
+Authentication · Database Design · API Architecture
+```
 
-User experience and accessibility
+**Frontend**
+```
+React · JavaScript (ES6+) · HTML5/CSS3 · PWA
+```
 
-Structuring maintainable UI code
+**Data & Infrastructure**
+```
+PostgreSQL · MongoDB · Supabase
+Git & GitHub · Postman · M-Pesa Daraja API
+```
 
-Connecting front-end systems with APIs
+---
 
-Performance-focused design
+## 🎓 Background
 
-🔹 Back-End Web Development
+- **ALX Software Engineering Program** — Full-Stack track (Front-End & Back-End)
+- **Science background** — brings analytical and systems thinking to every build
+- Currently deepening expertise in **Django**, **DRF**, and **scalable API design**
 
-Server-side application architecture
+---
 
-RESTful API design and integration
+## 🧩 How I Work
 
-Database design and data modeling
+I design before I code. I think in systems — breaking problems into components, modeling data carefully, and writing backend logic that's clean, maintainable, and ready for production. Good software lasts. It scales. It solves a real problem for a real person.
 
-Authentication and security principles
+---
 
-Writing clean, modular, production-ready code
+## 📫 Let's Connect
 
-💻 Technical Skills
-🌐 Front-End
+Open to collaboration, open source contributions, and meaningful tech projects.
 
-HTML5, CSS3
-
-JavaScript (ES6+)
-
-React
-
-Responsive Design
-
-UI/UX Principles
-
-⚙️ Back-End
-
-Node.js
-
-Express.js
-
-REST APIs
-
-Authentication & Security
-
-Server Architecture
-
-🗄 Databases
-
-MongoDB
-
-SQL fundamentals
-
-🛠 Tools & Workflow
-
-Git & GitHub
-
-VS Code
-
-Postman
-
-npm
-
-Environment configuration (.env)
-
-🎯 Current Focus
-
-I’m especially interested in building:
-
-📚 Educational platforms
-
-🌍 EdTech solutions
-
-📱 Youth empowerment applications
-
-🧾 Real-world business tools (tracking, management systems)
-
-🌐 Scalable full-stack web systems
-
-🧩 How I Think About Software
-
-I approach development with an engineering mindset:
-
-Break complex problems into systems
-
-Design before coding
-
-Prioritize maintainability
-
-Focus on performance and reliability
-
-Build for real users, not just demos
-
-For me, good software is not just code that runs — it’s code that lasts, scales, and solves a real problem.
-
-📌 Goals
-
-Become a strong Full-Stack Engineer
-
-Contribute to education-focused technology
-
-Build digital tools that empower communities
-
-Work on systems that impact thousands of users
-
-📫 Let’s Connect
-
-I’m always open to collaboration, learning, and meaningful tech projects.
-
-“Technology is most powerful when it improves people’s lives.”
+> *"Technology is most powerful when it improves people's lives."*
